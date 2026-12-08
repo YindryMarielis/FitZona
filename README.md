@@ -1,7 +1,7 @@
 # Inscripción Gimnasio FitZona
 
-**Estudiante:** Emanuel Valdez  
-**Matrícula:** 2024-0820
+**Estudiante:** Yindri Marielis  
+**Matrícula:** 2024-1103
 
 ## Descripción
 Aplicación en C# con Windows Forms que registra la inscripción mensual de un cliente y calcula el total según el plan, los servicios adicionales y la forma de pago.
